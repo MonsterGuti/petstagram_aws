@@ -140,11 +140,16 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 
+# Static files (CSS, JavaScript, Images)
 STATIC_URL = 'static/'
+
+# Това казва на Django къде да събира файловете на сървъра
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+# Това казва на Django къде да търси твоите оригинални статични файлове
 STATICFILES_DIRS = [
     BASE_DIR / 'static',
 ]
-
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
