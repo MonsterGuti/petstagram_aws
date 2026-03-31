@@ -32,12 +32,14 @@ DEBUG = True
 ALLOWED_HOSTS = [
     "127.0.0.1",
     "localhost",
+    "13.63.163.197",
     "gator-causal-monthly.ngrok-free.app",
 ]
 
 CSRF_TRUSTED_ORIGINS = [
     "http://127.0.0.1",
     "http://localhost",
+    "http://13.63.163.197",
     "https://gator-causal-monthly.ngrok-free.app",
 ]
 
